@@ -1,0 +1,80 @@
+body {
+  background: url("./static/images/axiom-pattern.png");
+  background-color: rgba(149, 149, 149, 0.295);
+  font-family: "Google Sans", sans-serif;
+}
+
+header {
+  text-align: center;
+  padding: 1%;
+  font-size: 1.4rem;
+  margin-bottom: 1%;
+}
+
+main {
+  text-align: center;
+}
+
+.customer-entry {
+  font-size: 1.3rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  height: 100px;
+  background-color: white;
+  border: 1px solid black;
+}
+
+.customer-entry input {
+  border: 2px solid black;
+}
+
+.customers-list li {
+  border: 1px solid black;
+  padding: 0.2%;
+  margin-top: 0.3%;
+  font-size: 1.1rem;
+  font-weight: bolder;
+  background-color: white;
+}
+
+button {
+  border: 1px solid red;
+}
+
+button:hover {
+  background-color: red;
+  border: 1px solid black;
+}
+
+#form-btn {
+  background-color: rgba(27, 204, 0, 0.504);
+  padding: 0.2%;
+  font-weight: bolder;
+  border-radius: 10%;
+  border: 2px solid black;
+  margin: 1%;
+}
+
+#form-btn:hover {
+  transform: translateY(-1px);
+  background-color: rgb(34, 255, 0);
+  box-shadow: 5px 5px;
+}
+
+#name,
+#email {
+  border-radius: 5%;
+}
+
+small {
+  font-weight: bolder;
+  margin: 0;
+  padding: 0;
+  font-size: 0.9rem;
+}
+
+h2 {
+  font-size: 1.3rem;
+  margin: 0.5%;
+}
